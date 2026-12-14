@@ -115,7 +115,7 @@ number passes: 178 rows (gate 100–4,000), watchlist coverage 40/40, ranks
 exactly 1–178, implied value monotonic non-increasing with 178 distinct
 values, 6 farm steps per row at 236–455 characters (gate 3–12 × 20–600),
 dashboard source 36.2 KB with no http/https anywhere, three 1440×900 PNG
-screenshots of 227–247 KB each (cap 512 KiB), and a 963 KB dossier
+screenshots of 234–247 KB each (cap 512 KiB), and a 997 KB dossier
 (cap 1.5 MiB) that an independent `buildDossier` rebuild reproduces byte for
 byte. Screenshots are genuine headless-Chromium renders of the dashboard:
 board, Steakhouse Financial detail, and the RWA-filtered board.
