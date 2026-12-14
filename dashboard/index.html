@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — protocols that record no token, ranked by implied value</title>
+<meta name="description" content="A peer-based radar of protocols that record no token: implied launch value range, launch likelihood, farm priority and a concrete farm plan for each.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Token Launch Radar</h1>
+      <p>Protocols that record no token, ranked by what a launch would imply — and how to farm them.</p>
+    </div>
+  </div>
+  <div class="snapshot" id="snapshot-meta">Loading snapshot…</div>
+</header>
+
+<main id="app" aria-live="polite">
+  <p class="loading">Loading the board…</p>
+</main>
+
+<footer class="footer">
+  <p>Implied value is this radar's own peer-based estimate, not a prediction that a token will launch or when.
+  “Records no token” means the snapshot carries neither a CoinGecko id nor a symbol — a gap in the record, not proof that no token exists.
+  Verify every protocol on its official channels before committing capital.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
